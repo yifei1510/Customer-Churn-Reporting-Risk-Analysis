@@ -65,6 +65,11 @@ This project demonstrates the following skills:
   - Internet service
   - Months subscribed
   - Contract type
+ 
+    <img width="779" height="439" alt="image" src="https://github.com/user-attachments/assets/98dc9fd1-a45c-4dfa-b71b-8fdb5991df7b" />
+
+<img width="770" height="433" alt="image" src="https://github.com/user-attachments/assets/a0d66f19-f77f-499f-95ac-a808ff237f1c" />
+
 
 ### Business Insights
 The dashboard shows that churn is strongly associated with several key customer account factors. Customers on month-to-month contracts, customers using fiber optic internet service, and customers with certain payment methods appear to have higher churn rates. Subscription length also shows a clear relationship with churn behaviour, with shorter-term customers appearing more likely to leave.
